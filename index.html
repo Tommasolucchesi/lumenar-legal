@@ -31,13 +31,13 @@
 <main>
 
 <h1>Informativa sulla privacy — Lumenar</h1>
-<p class="sub">Ultimo aggiornamento: 20 ottobre 2026 · Versione 3.0</p>
+<p class="sub">Ultimo aggiornamento: 10 novembre 2026 · Versione 3.1</p>
 
 <div class="todo">
   <h3>⚠️ Prima di pubblicare, completare:</h3>
   <ul>
     <li><strong>Indirizzo del titolare</strong> — <code>[INDIRIZZO]</code>. Per l'UE è obbligatorio anche nella scheda dello store.</li>
-    <li><strong>Email di contatto</strong> — <code>[EMAIL DI CONTATTO]</code> in 9 punti. Al momento non esiste un indirizzo attivo. Un contatto che non risponde dentro un'informativa è una dichiarazione falsa.</li>
+    <li><strong>Email di contatto</strong> — <code>[EMAIL DI CONTATTO]</code> in 5 punti (più 2 nella versione inglese). Al momento non esiste un indirizzo attivo. Un contatto che non risponde dentro un'informativa è una dichiarazione falsa.</li>
     <li><strong>Periodi di conservazione</strong> — <code>[DA CONFERMARE]</code>: vanno letti nelle impostazioni di PostHog e Sentry, non stimati.</li>
     <li><strong>Età minima</strong> — indicata a 14 anni (età del consenso digitale in Italia). Va resa coerente con la dichiarazione di pubblico in Play Console.</li>
   </ul>
@@ -46,11 +46,12 @@
 <div class="key">
   <h3>In una riga</h3>
   <p style="margin:0">
-    <strong>I tuoi dati di gioco non stanno su un server nostro, perché non abbiamo un server.</strong>
-    Partite, punteggi, obiettivi, serie e impostazioni vivono sul tuo telefono e non vengono inviati a noi.
+    <strong>I tuoi dati di gioco stanno sul tuo dispositivo, non su un server nostro, perché non abbiamo un
+    server.</strong> Partite, punteggi, obiettivi, serie e impostazioni restano da te.
     Lumenar non ha account, non chiede email, non chiede password. Le uniche cose che escono dal dispositivo
-    sono quelle tecniche necessarie a mostrare gli annunci, misurare in forma anonima come funziona l'app e
-    segnalarci gli errori.
+    sono quelle tecniche necessarie a mostrare gli annunci, misurare in forma anonima come funziona l'app,
+    segnalarci gli errori, e <strong>il voto da 0 a 5 stelle che dai alla fine di una partita</strong> —
+    anonimo, senza niente che permetta di risalire a te.
   </p>
 </div>
 
@@ -60,7 +61,7 @@
   Per qualsiasi domanda su questa informativa o sui tuoi dati: <strong>[EMAIL DI CONTATTO]</strong>.
 </p>
 
-<h2>2. Quali dati restano sul tuo telefono</h2>
+<h2>2. Quali dati restano sul tuo dispositivo</h2>
 <p>
   Questi dati <strong>non vengono mai inviati a noi né a nessun altro</strong>. Restano nella memoria dell'app sul
   tuo dispositivo, e li puoi esportare, ripristinare o eliminare in qualsiasi momento (§7):
@@ -74,6 +75,13 @@
 <p>
   <strong>Non ti chiediamo un'email e non ti chiediamo una password, perché non esiste alcun account.</strong>
   Non c'è un profilo su un server, non c'è una registrazione, non c'è un accesso.
+</p>
+<p>
+  <strong>Una sola cosa di gioco fa eccezione: il voto.</strong> Alla fine di una partita possiamo chiederti
+  quante stelle daresti. Se rispondi, quel voto (le stelle, il gioco, se stavi su web o su app, e l'ora) ci
+  viene inviato. <strong>Non contiene il tuo nome, né un identificativo del dispositivo, né i tuoi punteggi</strong>:
+  è un numero, un nome di gioco e un orario. Serve solo a capire quali giochi piacciono. Se non rispondi,
+  non parte nulla.
 </p>
 
 <h2>3. Quali dati escono dal dispositivo</h2>
@@ -93,6 +101,11 @@
   <tr>
     <td><strong>Diagnostica</strong>: segnalazione di arresti anomali ed errori, modello del dispositivo, versione del sistema e dell'app</td>
     <td>Sapere quando l'app si rompe, per ripararla</td>
+    <td>Interesse legittimo</td>
+  </tr>
+  <tr>
+    <td><strong>Valutazioni delle partite</strong>&nbsp;— se scegli di lasciarne una: il voto da 0 a 5 stelle, quale gioco, se eri su web o su app, e l'ora. Nessun nome, nessun identificativo del dispositivo, nessun punteggio</td>
+    <td>Capire quali giochi funzionano e quali no, così miglioriamo quelli che valgono</td>
     <td>Interesse legittimo</td>
   </tr>
   <tr>
@@ -117,6 +130,11 @@
     <td><strong>Google</strong> (AdMob, Google Ireland Ltd. / Google LLC)</td>
     <td>Erogazione degli annunci e gestione del consenso pubblicitario.</td>
     <td><a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a></td>
+  </tr>
+  <tr>
+    <td><strong>Supabase Inc.</strong></td>
+    <td>Archiviazione delle valutazioni delle partite (le stelle, il gioco, la piattaforma e l'ora).</td>
+    <td><a href="https://supabase.com/privacy" rel="noopener">supabase.com/privacy</a></td>
   </tr>
   <tr>
     <td><strong>PostHog Inc.</strong></td>
@@ -154,6 +172,7 @@
 <table>
   <tr><th>Dato</th><th>Conservazione</th></tr>
   <tr><td>Dati di gioco sul dispositivo</td><td>Finché non li elimini tu, dall'app. Restano tuoi, e solo tuoi.</td></tr>
+  <tr><td>Valutazioni delle partite</td><td>Finché servono a confrontare i giochi fra loro. Essendo anonime, non contengono nulla che permetta di risalire a te: non possiamo quindi cancellare &laquo;il tuo&raquo; voto in particolare, perché non sappiamo quale sia.</td></tr>
   <tr><td>Statistiche d'uso</td><td><code>[DA CONFERMARE]</code> — dipende dal periodo configurato in PostHog.</td></tr>
   <tr><td>Diagnostica degli errori</td><td><code>[DA CONFERMARE]</code> — dipende dal periodo configurato in Sentry.</td></tr>
   <tr><td>Dati di fatturazione e fiscali</td><td>Per il periodo previsto dalla legge italiana in materia contabile e fiscale.</td></tr>
@@ -207,19 +226,30 @@
   Le versioni precedenti restano disponibili su richiesta.
 </p>
 
+<h2>12. Versione web e versione app: cosa cambia</h2>
+<p>
+  Lumenar esiste in due forme e questa informativa vale per entrambe. <strong>Nella versione web</strong>, che è
+  quella attualmente online, non ci sono annunci pubblicitari, non ci sono acquisti e non ci sono notifiche:
+  quindi di quanto scritto sopra si applicano solo le statistiche d'uso, la diagnostica degli errori e le
+  valutazioni delle partite. Le sezioni su pubblicità, acquisti e Google Play riguardano la versione per app,
+  se e quando sarà pubblicata.
+</p>
+
 <hr class="lang">
 
 <h1 lang="en">Privacy Policy — Lumenar</h1>
-<p class="sub" lang="en">Last updated: 20 October 2026 · Version 3.0</p>
+<p class="sub" lang="en">Last updated: 10 November 2026 · Version 3.1</p>
 
 <div lang="en">
 <div class="key">
   <h3>In one line</h3>
   <p style="margin:0">
-    <strong>Your game data is not on a server of ours, because we do not have a server.</strong>
-    Games, scores, achievements, streaks and settings live on your phone and are never sent to us.
+    <strong>Your game data lives on your device, not on a server of ours, because we do not have a server.</strong>
+    Games, scores, achievements, streaks and settings stay with you.
     Lumenar has no accounts, asks for no email and no password. The only things that leave your device are the
-    technical ones needed to show ads, measure anonymously how the app is used, and tell us about crashes.
+    technical ones needed to show ads, measure anonymously how the app is used, tell us about crashes, and
+    <strong>the 0-to-5 star rating you give at the end of a game</strong> — anonymous, with nothing that
+    identifies you.
   </p>
 </div>
 
@@ -229,7 +259,7 @@
   For any question about this policy or your data: <strong>[CONTACT EMAIL]</strong>.
 </p>
 
-<h2>2. What stays on your phone</h2>
+<h2>2. What stays on your device</h2>
 <p>
   The following is <strong>never sent to us or to anyone else</strong>. It lives in the app's storage on your
   device, and you can export, restore or delete it at any time (§7): games played with score, duration and
@@ -238,13 +268,22 @@
   <strong>We do not ask for an email and we do not ask for a password, because there is no account.</strong>
   There is no server-side profile, no sign-up, no login.
 </p>
+<p>
+  <strong>One game-related item is the exception: the rating.</strong> At the end of a game we may ask how many
+  stars you would give. If you answer, that rating (the stars, the game, whether you were on web or app, and the
+  time) is sent to us. <strong>It contains no name, no device identifier and none of your scores</strong>: it is a
+  number, a game name and a timestamp. It exists only to see which games people like. If you do not answer,
+  nothing is sent.
+</p>
 
 <h2>3. What leaves the device</h2>
 <p>
   Advertising (advertising identifier, IP address, approximate device data, ad interactions) — to serve the ads
   that keep the app free, and with your consent to personalise them. Usage analytics (which screens you open,
   which games you start, anonymous usage events) — to understand which features matter. Diagnostics (crash and
-  error reports, device model, OS and app version) — to know when the app breaks. Purchases (if you subscribe,
+  error reports, device model, OS and app version) — to know when the app breaks. <strong>Game ratings</strong>, if
+  you choose to leave one (the 0-to-5 star score, which game, whether you were on web or app, and the time — no
+  name, no device identifier, no scores) — to see which games work and which do not. Purchases (if you subscribe,
   the purchase provider receives an anonymous device identifier and the purchase data) — to deliver and restore
   what you bought. <strong>We never receive your card or payment details</strong>: payment is handled entirely by
   Google Play. Legal bases: your consent for personalised advertising; legitimate interest for non-personalised
@@ -255,6 +294,7 @@
 <p>
   We do not sell your data. We use these processors, acting on our behalf:
   <strong>Google</strong> (AdMob — ad serving and consent management; Google Play — distribution and payments),
+  <strong>Supabase Inc.</strong> (storage of game ratings: the stars, the game, the platform and the time),
   <strong>PostHog Inc.</strong> (usage analytics),
   <strong>Sentry / Functional Software, Inc.</strong> (crash and error reporting),
   <strong>RevenueCat Inc.</strong> (subscriptions and in-app purchases).
@@ -269,7 +309,9 @@
 
 <h2>6. How long we keep it</h2>
 <p>
-  Game data on your device: until you delete it from the app. Analytics and diagnostics:
+  Game data on your device: until you delete it from the app. Game ratings: for as long as they are useful to
+  compare games against each other. Being anonymous, they contain nothing that identifies you, so we cannot delete
+  &ldquo;your&rdquo; rating in particular, because we cannot tell which one it is. Analytics and diagnostics:
   <code>[TO BE CONFIRMED]</code>, depending on the retention configured with each provider. Billing and tax data:
   for the period required by Italian accounting and tax law. Advertising identifier: handled by Google; once you
   withdraw consent it is no longer used to personalise ads.
@@ -313,6 +355,14 @@
 <p>
   If we make material changes we will update the date at the top and notify you in the app. Previous versions
   remain available on request.
+</p>
+
+<h2>12. Web version and app version: what differs</h2>
+<p>
+  Lumenar exists in two forms and this policy covers both. <strong>In the web version</strong>, which is the one
+  currently live, there are no ads, no purchases and no notifications: of everything written above, only usage
+  analytics, error diagnostics and game ratings apply. The sections on advertising, purchases and Google Play
+  concern the app version, if and when it is published.
 </p>
 </div>
 
