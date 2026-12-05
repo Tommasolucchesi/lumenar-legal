@@ -28,8 +28,8 @@ se si aggiorna il sorgente e non si copia qui, la pagina pubblica resta indietro
 
 ## Stato
 
-La pagina è la **versione 3.3 del 5 dicembre 2026**: contatto reale
-(`contatti@lumenar.app`) e **nessun segnaposto aperto**. Il titolare è indicato per
+La pagina è la **versione 3.4 del 5 dicembre 2026**: contatto reale
+(`privacy@lumenar.app`) e **nessun segnaposto aperto**. Il titolare è indicato per
 nome, come persona fisica: nessun indirizzo civico, perché l'art. 13 GDPR richiede
 un recapito del titolare e l'email lo è.
 
