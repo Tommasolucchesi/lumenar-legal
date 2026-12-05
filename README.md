@@ -28,10 +28,12 @@ se si aggiorna il sorgente e non si copia qui, la pagina pubblica resta indietro
 
 ## Stato
 
-La pagina è la versione 3.0 del 20 ottobre 2026, con **segnaposto ancora aperti**:
-`[INDIRIZZO]`, `[EMAIL DI CONTATTO]`, `[DA CONFERMARE]`. Va ripubblicata quando
-l'indirizzo del titolare e l'email di supporto saranno reali: fino ad allora **non va
-usata come URL definitivo in Play Console**.
+La pagina è la **versione 3.3 del 5 dicembre 2026**: contatto reale
+(`contatti@lumenar.app`) e **nessun segnaposto aperto**. Il titolare è indicato per
+nome, come persona fisica: nessun indirizzo civico, perché l'art. 13 GDPR richiede
+un recapito del titolare e l'email lo è.
+
+Ad ogni modifica: bumpare la versione **e** la data, in italiano e in inglese.
 
 ## Dominio proprio (facoltativo)
 
